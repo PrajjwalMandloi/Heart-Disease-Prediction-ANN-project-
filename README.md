@@ -6,6 +6,12 @@ The trained model is integrated with a Streamlit web application where users can
 
 ---
 
+
+## 📸 Application Screenshot
+
+![Heart Disease Prediction App](h1_app1.png,h1_app2.png) 
+
+
 ## 📌 Project Overview
 
 Heart disease is one of the major health concerns worldwide. This project uses patient health-related features to build an Artificial Neural Network model that predicts whether a patient is likely to have heart disease.
@@ -77,10 +83,6 @@ The output represents the probability of heart disease.
 
 Probability < 0.50 → Low Risk
 Probability ≥ 0.50 → High Risk
-
-## 📸 Application Screenshot
-
-![Heart Disease Prediction App](h1_app1.png)
 
 
 📊 Model Performance
