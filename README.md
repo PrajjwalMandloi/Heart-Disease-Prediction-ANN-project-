@@ -80,7 +80,8 @@ Probability ≥ 0.50 → High Risk
 
 ## 📸 Application Screenshot
 
-![Heart Disease Prediction App](screenshots/h1_app1.png)
+![Heart Disease Prediction App](h1_app1.png)
+
 
 📊 Model Performance
 
