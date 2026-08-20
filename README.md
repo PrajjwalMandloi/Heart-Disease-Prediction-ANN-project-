@@ -9,7 +9,7 @@ The trained model is integrated with a Streamlit web application where users can
 
 ## 📸 Application Screenshot
 
-![Heart Disease Prediction App](h1_app1.png,h1_app2.png) 
+![Heart Disease Prediction App](screenshots/app.png)
 
 
 ## 📌 Project Overview
